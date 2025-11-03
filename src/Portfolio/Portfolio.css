@@ -1,0 +1,27 @@
+.line3{
+    width: 100px;
+    height: 4px;
+ }
+.layer{
+    background-color: #1abc9ce6;
+    opacity: 0;
+    transition: 0.6s opacity;
+}
+.img-container{
+    position: relative;
+}
+.img-container .layer{
+position: absolute;
+inset: 0;
+background-color: #1abc9ce6;
+top: 0;
+transition: 0.6s;
+opacity: 0;
+}
+.img-container:hover .layer{
+    top: 0;
+    opacity: 1;
+}
+.outer{
+   cursor: pointer;
+}

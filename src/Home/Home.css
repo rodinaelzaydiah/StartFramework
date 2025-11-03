@@ -1,0 +1,11 @@
+.home-content{
+    background-color: #1abc9c;
+}
+.home-content img, .home-content h3{
+    display: inline-block;
+}
+
+ .line{
+    width: 100px;
+    height: 4px;
+ }
